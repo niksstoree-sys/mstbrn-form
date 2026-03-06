@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Apply Staff</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+<img src="logo.png" class="logo">
+<div class="menu">
+<a href="index.html">Home</a>
+<a href="staff.html">Staff</a>
+<a href="apply.html">Apply</a>
+<a href="rules.html">Rules</a>
+</div>
+</nav>
+
+<section class="form-section">
+
+<h1>Formulir Pendaftaran Staff</h1>
+
+<form id="applyForm">
+
+<input type="text" placeholder="Username Roblox" id="roblox" required>
+
+<input type="text" placeholder="Username Discord" id="discord" required>
+
+<label>Apa kamu yakin bisa menjalankan tugas dengan baik?</label>
+<select id="tugas">
+<option>Ya saya bisa</option>
+<option>Tidak</option>
+<option>Saya akan mencobanya</option>
+
+</select>
+
+<label>Siap menerima teguran jika tidak berkontribusi?</label>
+<select id="teguran">
+<option>Siap</option>
+<option>Tidak</option>
+</select>
+
+<textarea id="alasan" placeholder="Jelaskan kenapa kamu ingin bergabung"></textarea>
+
+<label>Pilih Role</label>
+<select id="role">
+<option>Admin Map</option>
+<option>Admin Discord</option>
+<option>Moderator Map</option>
+<option>Moderator Discord</option>
+<option>Staff Map</option>
+<option>Staff Discord</option>
+<option>Head Admin</option>
+<option>Developer Map</option>
+</select>
+
+<button type="submit">Kirim Form</button>
+
+</form>
+
+<p class="note">
+Kami akan mempertimbangkan pengajuan kamu dalam waktu 2‑4 hari.
+</p>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
